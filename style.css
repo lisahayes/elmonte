@@ -140,3 +140,12 @@ img{max-width:100%;height:auto;display:block}
   .nav-phone{padding:.5rem .8rem;font-size:.88rem}
 }
 @media(max-width:560px){.footer-grid{grid-template-columns:1fr}}
+
+/* WDFM expansion - table and sibling links */
+.section table{width:100%;border-collapse:collapse;margin:1.25rem 0;font-size:.92rem}
+.section table thead tr{background:var(--primary,#1E3A5F);color:#fff}
+.section table th,.section table td{padding:.65rem .85rem;border:1px solid var(--border,#e2e5ea);text-align:left}
+.section table tbody tr:nth-child(even){background:var(--bg-alt,#f7f9fc)}
+.section table caption{caption-side:bottom;font-size:.8rem;color:var(--text-light,#6b7280);padding-top:.5rem;text-align:left}
+.sibling-links{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.5rem 1.5rem}
+.sibling-links li a{color:var(--primary,#1E3A5F);font-weight:600}
